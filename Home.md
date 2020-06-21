@@ -31,3 +31,5 @@ adb shell settings put secure enabled_accessibility_services de.ozerov.fully/de.
   * USB debugging
 
 * Use USB to "Transfer files"
+
+* ```adb devices```
