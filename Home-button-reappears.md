@@ -10,4 +10,4 @@ How to make disappear in the first place?
 
 * Quickly launch Amazon Music (blue app called Music with Amazon arrow)
 
-* Repeat until popup com.xxx.xxx stopped and home button disappears
+* Repeat until popup com.amazon.mp3 blocked and home button disappears
