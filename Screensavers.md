@@ -1,4 +1,4 @@
-https://wallpaperscraft.com/catalog/nature/800x1200
+https://wallpaperscraft.com/all/800x1280
 
 Stored in s3
 
