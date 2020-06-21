@@ -1,3 +1,3 @@
-https://wallpaperscraft.com/tag/background/800x1200/page2
+https://wallpaperscraft.com/catalog/nature/800x1200
 
 Stored in s3
