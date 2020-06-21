@@ -20,3 +20,14 @@ Enable Fully-Kiosk-Browser through ADB
 ~~~
 adb shell settings put secure enabled_accessibility_services de.ozerov.fully/de.ozerov.fully.FireAccessibilityService
 ~~~
+
+
+### For adb debugging:
+
+* Developer Options:
+
+  * On
+
+  * USB debugging
+
+* Use USB to "Transfer files"
